@@ -102,7 +102,7 @@ CodeClash/
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/yourusername/CodeClash.git
+git clone https://github.com/FahadAhmed-8/CodeClash.git
 cd CodeClash
 ```
 
@@ -201,7 +201,7 @@ VITE_COMPILER_URL=http://localhost:8000
 ```
 MONGO_URI=mongodb+srv://...
 JWT_SECRET=your_secret
-ADMIN_SECRET_KEY=CodeClash_Secret_99
+ADMIN_SECRET_KEY=your_admin_secret
 FRONTEND_URL=http://localhost:5173
 PORT=5000
 ```
